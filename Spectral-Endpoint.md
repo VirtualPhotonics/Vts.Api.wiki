@@ -2,7 +2,7 @@
 
 `/api/v1/spectral`
 
-## Spectral Endpoint Parmeters
+## Spectral Parmeters
 
 ### __Spectral Properties__
 
