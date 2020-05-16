@@ -31,6 +31,7 @@
 |||dRdMusp||Derivative of reflectance (R) with respect to reduced scattering coefficient (musp)
 |||dRdG||Derivative of reflectance (R) with respect to anisotropy coefficient (g)
 |||dRdN||Derivative of reflectance (R) with respect to refractive index (n)
+|NoiseValue|double|`Any<double>`|no|defaults to 0
 
 _*Objects defined in detail below_
 
