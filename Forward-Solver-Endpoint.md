@@ -4,33 +4,52 @@
 
 ## Forward Solver Parameters
 
-```json
-{
-    "forwardSolverType": "PointSourceSDA",
-    "solutionDomain": "ROfFxAndTime",
-    "xAxis": {
-    	"axis": "time",
-    	"axisRange": {
-        	"start": 0.001,
-        	"stop": 0.05,
-        	"count": 51
-    	}
-    },
-    "independentAxis": {
-    	"axis": "fx",
-    	"axisRange": {
-        	"start": 0,
-        	"stop": 0.5,
-        	"count": 11
-    	}
-    },
-    "opticalProperties": {
-	        "mua": 0.06,
-	        "musp": 1.06,
-	        "g": 0.8,
-	        "n": 1.4
-    },
-    "modelAnalysis": "R",
-    "noiseValue": "0"
-}
-```
+### __Forward Solver Properties__
+
+|Property|Type|Values|Required|Description
+|---|---|---|:---:|---|
+|ForwardSolverType|string|PointSourceSDA|yes|
+|||DistributedPointSourceSDA||
+|||DistributedGaussianSourceSDA||
+|||DeltaPOne||
+|||MonteCarlo||
+|||Nurbs||
+|||TwoLayerSDA||
+|SolutionDomain|string|ROfRho|yes|
+|||ROfFx||
+|||ROfRhoAndTime||
+|||ROfFxAndTime||
+|||ROfRhoAndFt||
+|||ROfFxAndFt||
+|XAxis*|object|`Object`|yes|
+|IndependentAxis*|object|`Object`|yes if 2 axes are present|
+|SecondIndependentAxis*|object|`Object`|no|
+|WavelengthOpticalPropertyList*|array|`Array<Object>`|no|
+|OpticalProperties*|object|`Array<Object>`|yes unless using wavelength|
+|ModelAnalysis|string|R|yes|
+|||dRdMua||reflectance forward analysis type
+|||dRdMusp||
+|||dRdG||
+|||dRdN||
+
+_*Objects defined in detail below_
+
+### __X-Axis object__
+
+|Property|Type|Values|Required|
+|---|---|---|:---:|
+|Axis|string|`Any<string>`|yes
+|AxisRange*|double|`Object`|yes
+
+_*Object defined in detail below_
+
+### __AxisRange object__
+
+|Property|Type|Values|Required|
+|---|---|---|:---:|
+|Start|double|`Any<double>`|yes
+|Stop|double|`Any<double>`|yes
+|Count|double|`Any<double>`|yes
+
+## Sample Payload
+## Sample Result
