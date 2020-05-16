@@ -26,20 +26,35 @@
 |SecondIndependentAxis*|object|`Object`|no|
 |WavelengthOpticalPropertyList*|array|`Array<Object>`|no|
 |OpticalProperties*|object|`Array<Object>`|yes unless using wavelength|
-|ModelAnalysis|string|R|yes|
-|||dRdMua||reflectance forward analysis type
-|||dRdMusp||
-|||dRdG||
-|||dRdN||
+|ModelAnalysis|string|R|yes|reflectance forward analysis type
+|||dRdMua||derivative of reflectance (R) with respect to absorption coefficient (mua)
+|||dRdMusp||derivative of reflectance (R) with respect to reduced scattering coefficient (musp)
+|||dRdG||derivative of reflectance (R) with respect to anisotropy coefficient (g)
+|||dRdN||derivative of reflectance (R) with respect to refractive index (n)
 
 _*Objects defined in detail below_
 
 ### __X-Axis object__
 
-|Property|Type|Values|Required|
+|Property|Type|Values|Required
 |---|---|---|:---:|
 |Axis|string|`Any<string>`|yes
 |AxisRange*|double|`Object`|yes
+
+### __Independent Axis object__
+
+|Property|Type|Values|Required|Description
+|---|---|---|:---:|---|
+|Axis|string|`Any<string>`|yes|
+|AxisValue|double|Any<double>|yes|only required if range is not specified
+|AxisRange*|object|`Object`|yes|only required if value is not specified
+
+### __Second Independent Axis object__
+
+|Property|Type|Values|Required
+|---|---|---|:---:|
+|Axis|string|`Any<string>`|yes
+|AxisValue|double|Any<double>|yes
 
 _*Object defined in detail below_
 
