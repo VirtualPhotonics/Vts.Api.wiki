@@ -22,10 +22,10 @@
 |||ROfRhoAndFt||
 |||ROfFxAndFt||
 |XAxis*|object|`Object`|yes|
-|IndependentAxis*|object|`Object`|yes if 2 axes are present|
+|IndependentAxis*|object|`Object`|yes|required when 2 axes are present
 |SecondIndependentAxis*|object|`Object`|no|
-|WavelengthOpticalPropertyList*|array|`Array<Object>`|no|
-|OpticalProperties*|object|`Array<Object>`|yes unless using wavelength|
+|WavelengthOpticalPropertyList*|array|`Array<OpticalProperties>`|no|
+|OpticalProperties*|object|`Object`|yes|not required when using wavelength
 |ModelAnalysis|string|R|yes|reflectance forward analysis type
 |||dRdMua||derivative of reflectance (R) with respect to absorption coefficient (mua)
 |||dRdMusp||derivative of reflectance (R) with respect to reduced scattering coefficient (musp)
@@ -46,7 +46,7 @@ _*Objects defined in detail below_
 |Property|Type|Values|Required|Description
 |---|---|---|:---:|---|
 |Axis|string|`Any<string>`|yes|
-|AxisValue|double|Any<double>|yes|only required if range is not specified
+|AxisValue|double|`Any<double>`|yes|only required if range is not specified
 |AxisRange*|object|`Object`|yes|only required if value is not specified
 
 ### __Second Independent Axis object__
@@ -54,7 +54,16 @@ _*Objects defined in detail below_
 |Property|Type|Values|Required
 |---|---|---|:---:|
 |Axis|string|`Any<string>`|yes
-|AxisValue|double|Any<double>|yes
+|AxisValue|double|`Any<double>`|yes
+
+### __Optical Properties object__
+
+|Property|Type|Values|Required|Description
+|---|---|---|:---:|---|
+|mua|string|`Any<string>`|yes|
+|musp|double|`Any<double>`|yes|
+|g|double|`Object`|yes|
+|n|double|`Object`|yes|
 
 _*Object defined in detail below_
 
