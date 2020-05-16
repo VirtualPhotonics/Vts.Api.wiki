@@ -13,14 +13,14 @@
 |PlotName|string|`Any<string>`|yes
 |TissueType|string|`Any<string>`|yes
 |AbsorberConcentration*|array|`Array<Object>`|yes
-|BloodConcentration*|array|`Object`|yes
+|BloodConcentration*|object|`Object`|yes
 |ScattererType|string|PowerLaw|yes
 |||Intralipid|
 |||Mie|
-|PowerLawScatterer*|array|`Object`|yes if scatterer type is PowerLaw
-|IntralipidScatterer*|array|`Object`|yes if scatterer type is Intralipid
-|MieScatterer*|array|`Object`|yes if scatterer type is Mie
-|XAxis*|array|`Object`|yes
+|PowerLawScatterer*|object|`Object`|yes if scatterer type is PowerLaw
+|IntralipidScatterer*|object|`Object`|yes if scatterer type is Intralipid
+|MieScatterer*|object|`Object`|yes if scatterer type is Mie
+|XAxis*|object|`Object`|yes
 
 _*Objects defined in detail below_
 
